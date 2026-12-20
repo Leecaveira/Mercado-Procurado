@@ -29,3 +29,5 @@ Mercado-Procurado/
 - `<title>` próprio em cada página (antes todas eram "index do projeto").
 - `lang="pt-BR"` e `alt` no logo.
 - Removido `Estilo.css` da raiz, que não era usado por nenhuma página (guardado em `~/IA/_quarentena/github-mercado-css-20-12-2026/`).
+- Imagens convertidas de PNG para WebP (qualidade 85): **14 MB → 1,2 MB**; referências atualizadas. Originais em `~/IA/_quarentena/mercado-imagens-png-20-12-2026/`.
+- `loading="lazy"` nas imagens e `meta description` por página.
